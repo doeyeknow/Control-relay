@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*.local
+.env
+*.log
+
+.cron-secret
+.aikeys-secrets
+tsconfig.tsbuildinfo
+.vercel/
+.env.example
